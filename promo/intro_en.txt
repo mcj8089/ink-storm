@@ -1,0 +1,37 @@
+========================================
+Ink Storm — Game Presentation (English)
+========================================
+
+【Title / 游戏名】
+Ink Storm
+
+【Basic Introduction / 基础介绍】
+Ink Storm is a free, browser-based 2D drawing survival game. Your pen is your only weapon. On a living notebook page, you draw shapes to fend off endless waves of cute-but-relentless doodle monsters. Manage your Ink, protect your Hearts, build up your Fever meter, and chain combos to survive the scribble storm. Pick power cards after every level, face off against giant bosses (the Paint Golem, the Ink Dragon, the Spider Queen, and the final Scribble King), and travel across four hand-drawn worlds: Notebook, Neon City, Ink Forest, and Cosmic Doodle.
+
+Ink Storm is an original reimagining inspired by the notebook-drawing action genre. All characters, scenes, audio, and UI are freshly generated — no copyrighted assets are used.
+
+【How to Play / 玩法】
+- Hold and drag (mouse or finger) to draw directly on the page.
+- Swipe through monsters to SLASH them.
+- Draw a CIRCLE around a group to LASSO the whole bunch at once.
+- Draw a ZIGZAG to call down LIGHTNING (zap).
+- Draw a SPIRAL to summon a TORNADO that sucks monsters in.
+- Draw a TRIANGLE to raise a SHIELD around your hero.
+- Quick TAP to drop an INK BOMB (area blast).
+- Every shape costs Ink. Refill by waiting, or trigger FEVER for free ink and double score.
+- Do NOT slash the FLOWERS — hitting them hurts you!
+- Reach a 40+ combo and fill the Fever meter for massive score multipliers.
+- Pick one of three Power Cards after each level to grow stronger.
+- Press P to pause.
+
+【SEO Keywords / SEO 关键词】
+ink storm game, draw to survive, notebook drawing game, doodle survival, slash monsters, lasso circle game, lightning zap game, tornado drawing game, shield triangle, ink bomb, boss battle game, paint golem, ink dragon, spider queen, fever combo, free browser game, html5 action game, hypercasual drawing, scribble storm, pencil warrior
+
+【Category / 所属类目】
+Action, Arcade, Casual, Drawing, Survival, Hypercasual, HTML5 Browser Game, Single-player
+
+【Platforms / 平台】
+Desktop (mouse) and Mobile (touch). Runs in any modern browser. No download, no account required.
+
+【Share / 裂变分享】
+Share your score to Facebook, X (Twitter), Reddit, WhatsApp, and Telegram with an optional name tag to challenge friends.
